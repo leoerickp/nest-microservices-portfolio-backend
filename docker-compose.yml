@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  db:
+    container_name: mongoDB
+    image: mongo:6.0.5
+    restart: always
+    ports:
+      - "27017:27017"
+    environment:
+      MONGODB_DATABASE: profolioDB
+    volumes:
+      - ./mongo:/data/db
